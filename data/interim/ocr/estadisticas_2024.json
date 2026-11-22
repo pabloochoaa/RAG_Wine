@@ -1,0 +1,8 @@
+{
+ "id": "estadisticas_2024",
+ "path": "data/raw/datos/estadisticas/estadisticas_2024.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": "RIOJa\n\n“Resultados y\nestadisticas\n\n"
+ }
+}

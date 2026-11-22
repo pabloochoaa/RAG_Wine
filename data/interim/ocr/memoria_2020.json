@@ -1,0 +1,12 @@
+{
+ "id": "memoria_2020",
+ "path": "data/raw/datos/memorias/memoria_2020.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": "MEMORIA ANUAL 2020\n\nCONSEJO REGULADOR\nDE LA DENOMINACIÓN DE ORIGEN CALIFICADA RIOJA\n\n",
+  "17": "CONSEJO REGULADOR\n\nPERSONAL\n\nAS dd h\no AE SA y y 4\n\n\"pr E\nANI\nDNA,\n\ny\n\n. A\n. TI E\na\na yn?\no A)\n$“ y.\n119408 ,\n”\n\na\n\n-.\n-\npa\n\n»»\n' mmm»\nDALE My! 1\n\n",
+  "49": "COMUNICACIÓN Y PROMOCIÓN\nFORMACIÓN\n\n> RIOJa\n\nTransmite\nel conocimiento\n\nRIOJA WINE\n\nde los vinos Rioja ACADEMY v ó\na ojaWineAcademy HAZTE EXPERTO ¿\n\nRA\n\nen Rioja a distancia |\n\n\"+.\"\n\nY\n\nrRIoOJa [a\n\nHAZTE EXPERTO\n\nen Rioja a distancia\n\n",
+  "51": "ENOTURISMO\n\n12]\n[)\n7]\npr]\n8]\nLU\nal\npr\no\nLu\njun]\n(=/\n>\nE\n2\n>\ne]\n[=)\nPe\n=\nLl\n2\n(=1\n=D\n\n",
+  "53": "ENOTURISMO\n\n92)\n[e\n=\nra]\n(E)\npra]\n[a aa\npra\n[e]\nLu\nju)\n[>]\n>\n=\n2\nSs\nY)\n[e]\n=\n=\nLU\nju)\n[>\nE)\n\n53\n"
+ }
+}

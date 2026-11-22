@@ -1,0 +1,8 @@
+{
+ "id": "memoria_2024_resumen_ejecutivo",
+ "path": "data/raw/datos/memorias/memoria_2024_resumen-ejecutivo.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": "MEMORIA\nANUAL\n\nCONSEJO REGULADOR DE\nLA DENOMINACIÓN DE\nORIGEN CALIFICADA RIOJA\n\nRESUMEN EJECUTIVO\n\n"
+ }
+}

@@ -1,0 +1,773 @@
+version: 1
+descripcion: Inventario de fuentes del corpus RAG DOCa Rioja. Cada entrada es un documento de data/raw. Los campos de vigencia alimentan los metadatos de cada fragmento.
+fuentes:
+- id: 2026_10_pliego_condiciones_mapa_vigente
+  path: data/raw/normativa/pliego/2026-10_pliego-condiciones_MAPA_vigente.pdf
+  url: https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/pliegodecondicionesdocarioja_tcm35-552276.pdf
+  capa: normativa
+  tipo: pliego
+  fuente: Ministerio de Agricultura, Pesca y Alimentación (mapa.gob.es)
+  fecha_publicacion_web: 2026/10
+  version: consolidada 19/10/2026
+  vigencia_desde: '2026-10-19'
+  vigente: true
+  nota: 'Texto consolidado del MAPA: última modificación BOE de 19/10/2026'
+- id: documento_unico_mapa
+  path: data/raw/normativa/pliego/documento-unico_MAPA.pdf
+  url: https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/documentounicodocarioja_tcm30-655340.pdf
+  capa: normativa
+  tipo: documento_unico
+  fuente: Ministerio de Agricultura, Pesca y Alimentación (mapa.gob.es)
+  vigente: true
+  por_verificar: fecha de la versión (cita el Reglamento Delegado (UE) 2025/27)
+- id: boe_a_2026_21760_modif_pliego
+  path: data/raw/normativa/pliego/2026-10_BOE-A-2026-21760_modif-pliego.pdf
+  url: https://www.boe.es/boe/dias/2026/10/19/pdfs/BOE-A-2026-21760.pdf
+  capa: normativa
+  tipo: boe_pliego
+  fuente: Boletín Oficial del Estado (boe.es)
+  anio: 2026
+  vigencia_desde: '2026-10-19'
+  vigente: true
+- id: boe_a_2025_21898_modif_pliego_am13
+  path: data/raw/normativa/pliego/2025-10_BOE-A-2025-21898_modif-pliego-AM13.pdf
+  url: https://www.boe.es/boe/dias/2025/10/30/pdfs/BOE-A-2025-21898.pdf
+  capa: normativa
+  tipo: boe_pliego
+  fuente: Boletín Oficial del Estado (boe.es)
+  anio: 2025
+  vigencia_desde: '2025-10-30'
+  vigente: true
+  nota: Sus cambios siguen en vigor salvo lo modificado en 2026
+- id: 2025_10_pliego_condiciones_am13
+  path: data/raw/normativa/pliego/2025-10_pliego-condiciones_AM13.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/11/pliego-de-condiciones-am13.pdf
+  capa: normativa
+  tipo: pliego
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/11
+  version: AM13
+  vigencia_desde: '2025-10-30'
+  vigencia_hasta: '2026-10-19'
+  vigente: false
+  nota: Sustituido por la modificación publicada en el BOE de 19/10/2026 (instalaciones de crianza, control)
+- id: 2023_06_pliego_condiciones
+  path: data/raw/normativa/pliego/2023-06_pliego-condiciones.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/07/pliego-de-condiciones-de-la-doca-rioja-en-vigor.pdf
+  capa: normativa
+  tipo: pliego
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/07
+  version: '2023'
+  vigencia_desde: '2023-06-07'
+  vigencia_hasta: '2024-07-04'
+  vigente: false
+  nota: Versión de junio de 2023; la de julio de 2024 no está en el corpus
+- id: 2026_normas_campana_oc_2_2026
+  path: data/raw/normativa/normas_campana/2026_normas-campana_OC-2-2026.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/05/oficio-circular-2-2026-normas-campana-2026.pdf
+  capa: normativa
+  tipo: normas_campana
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/05
+  campana: 2026
+  vigencia_desde: '2026'
+  vigente: true
+- id: 2025_normas_campana_oc_2_2025
+  path: data/raw/normativa/normas_campana/2025_normas-campana_OC-2-2025.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/07/2025-02-normas-de-campana-de-vendimia-2025-firmado.pdf
+  capa: normativa
+  tipo: normas_campana
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/07
+  campana: 2025
+  vigencia_desde: '2025'
+  vigencia_hasta: '2026'
+  vigente: false
+- id: 2024_normas_campana_oc_2_2024
+  path: data/raw/normativa/normas_campana/2024_normas-campana_OC-2-2024.pdf
+  url: https://riojawine.com/wp-content/uploads/2024/06/oficio-2-2024-normas-campana-firmadas.pdf
+  capa: normativa
+  tipo: normas_campana
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2024/06
+  campana: 2024
+  vigencia_desde: '2024'
+  vigencia_hasta: '2025'
+  vigente: false
+- id: 2023_normas_campana_oc_2_2023
+  path: data/raw/normativa/normas_campana/2023_normas-campana_OC-2-2023.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/07/2-2023-normas-de-campana-2023.pdf
+  capa: normativa
+  tipo: normas_campana
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/07
+  campana: 2023
+  vigencia_desde: '2023'
+  vigencia_hasta: '2024'
+  vigente: false
+- id: 2022_normas_campana_oc_2_2022
+  path: data/raw/normativa/normas_campana/2022_normas-campana_OC-2-2022.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/oficio-circular-2-2022-normas-de-campana-2022.pdf
+  capa: normativa
+  tipo: normas_campana
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  campana: 2022
+  vigencia_desde: '2022'
+  vigencia_hasta: '2023'
+  vigente: false
+- id: 2021_normas_campana_oc_2_2021
+  path: data/raw/normativa/normas_campana/2021_normas-campana_OC-2-2021.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/oficio-circular-2-2021-normas-de-campana-2021.pdf
+  capa: normativa
+  tipo: normas_campana
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  campana: 2021
+  vigencia_desde: '2021'
+  vigencia_hasta: '2022'
+  vigente: false
+- id: 2020_normas_campana_oc_3_2020
+  path: data/raw/normativa/normas_campana/2020_normas-campana_OC-3-2020.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/oficio-3-2020-normas-de-campana-2020.pdf
+  capa: normativa
+  tipo: normas_campana
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  campana: 2020
+  vigencia_desde: '2020'
+  vigencia_hasta: '2021'
+  vigente: false
+- id: 2026_oc_9_declaracion_jurada_compraventa_mostos
+  path: data/raw/normativa/oficios_circulares/2026_OC-9_declaracion-jurada-compraventa-mostos.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/10/oficio-circular-9-2026-declaracion-jurada-de-elaboracion-compra-venta-mostos.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/10
+  anio: 2026
+  campana: 2026
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2026_oc_8_declaracion_jurada_elaboracion
+  path: data/raw/normativa/oficios_circulares/2026_OC-8_declaracion-jurada-elaboracion.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/10/oficio-circular-8-2026-declaracion-jurada-de-elaboracion.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/10
+  anio: 2026
+  campana: 2026
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2026_oc_7_traslado_mostos_vinos_vendimia
+  path: data/raw/normativa/oficios_circulares/2026_OC-7_traslado-mostos-vinos-vendimia.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/08/oficio-circular-7-2026-normas-traslados-mostos-y-vinos-vendimia.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/08
+  anio: 2026
+  campana: 2026
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2026_oc_6_rendimientos_rioja_alta_alavesa
+  path: data/raw/normativa/oficios_circulares/2026_OC-6_rendimientos-rioja-alta-alavesa.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/08/oficio-6-2026-firmado-rendimientos-vinedos-2026-rioja-alta-y-alavesa-portal-del-viticultor.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/08
+  anio: 2026
+  campana: 2026
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2026_oc_5_control_rendimiento_vinedos
+  path: data/raw/normativa/oficios_circulares/2026_OC-5_control-rendimiento-vinedos.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/07/oficio-circular-5-2026-control-rdto-vinedos-2026-portal-del-viticultor.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/07
+  anio: 2026
+  campana: 2026
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2026_oc_4_correccion_alcoholica
+  path: data/raw/normativa/oficios_circulares/2026_OC-4_correccion-alcoholica.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/07/oficio-4-2026.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/07
+  anio: 2026
+  campana: 2026
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2026_oc_3_adelanto_calificacion
+  path: data/raw/normativa/oficios_circulares/2026_OC-3_adelanto-calificacion.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/07/oficio-3-2026.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/07
+  anio: 2026
+  campana: 2026
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2026_oc_1_plazo_amparo_uva_2025
+  path: data/raw/normativa/oficios_circulares/2026_OC-1_plazo-amparo-uva-2025.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/02/oficio-circular-1-2026.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/02
+  anio: 2026
+  campana: 2026
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2025_oc_8_declaracion_jurada_compraventa_mostos
+  path: data/raw/normativa/oficios_circulares/2025_OC-8_declaracion-jurada-compraventa-mostos.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/10/8-2025-declaracion-jurada-de-elaboracion-compra-venta-mostos.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/10
+  anio: 2025
+  campana: 2025
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2025_oc_7_declaracion_jurada_elaboracion
+  path: data/raw/normativa/oficios_circulares/2025_OC-7_declaracion-jurada-elaboracion.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/10/7-2025-declaracion-jurada-de-elaboracion.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/10
+  anio: 2025
+  campana: 2025
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2025_oc_6_traslado_mostos_vinos_vendimia
+  path: data/raw/normativa/oficios_circulares/2025_OC-6_traslado-mostos-vinos-vendimia.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/08/6-2025-normas-obligado-cumplimiento-traslado-mostos-y-vinos-vendimia.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/08
+  anio: 2025
+  campana: 2025
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2025_oc_5_ensayo_tintos_menos_11_vol
+  path: data/raw/normativa/oficios_circulares/2025_OC-5_ensayo-tintos-menos-11-vol.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/08/5-2025-normas-de-actuacion-de-ensayo-vinificacion-uva-tinta-vol-natural-inferior-a-11-vol.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/08
+  anio: 2025
+  campana: 2025
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2025_oc_4_medidas_control_adicionales
+  path: data/raw/normativa/oficios_circulares/2025_OC-4_medidas-control-adicionales.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/08/4-2025-medidas-de-control-adicionales-para-la-campana-2025-2026.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/08
+  anio: 2025
+  campana: 2025
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2025_oc_3_medidas_control_adicionales
+  path: data/raw/normativa/oficios_circulares/2025_OC-3_medidas-control-adicionales.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/08/oficio-3-2025.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/08
+  anio: 2025
+  campana: 2025
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2025_oc_1_plazo_amparo_uva_2024
+  path: data/raw/normativa/oficios_circulares/2025_OC-1_plazo-amparo-uva-2024.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/03/oficio-circular-1-2025.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/03
+  anio: 2025
+  campana: 2025
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2024_oc_6_declaracion_jurada_mostos
+  path: data/raw/normativa/oficios_circulares/2024_OC-6_declaracion-jurada-mostos.pdf
+  url: https://riojawine.com/wp-content/uploads/2024/10/oficio-circular-6-2024-declaracion-jurada-de-elaboracion-mostos.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2024/10
+  anio: 2024
+  campana: 2024
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2024_oc_5_declaracion_jurada_elaboracion
+  path: data/raw/normativa/oficios_circulares/2024_OC-5_declaracion-jurada-elaboracion.pdf
+  url: https://riojawine.com/wp-content/uploads/2024/10/oficio-circular-5-2024-declaracion-jurada-de-elaboracion.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2024/10
+  anio: 2024
+  campana: 2024
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2024_oc_4_traslado_mostos_vinos_vendimia
+  path: data/raw/normativa/oficios_circulares/2024_OC-4_traslado-mostos-vinos-vendimia.pdf
+  url: https://riojawine.com/wp-content/uploads/2024/09/oficio-circular-no-4-2024-normas-traslados-mostos-y-vinos-vendimia.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2024/09
+  anio: 2024
+  campana: 2024
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2024_oc_3_vinos_de_pueblo
+  path: data/raw/normativa/oficios_circulares/2024_OC-3_vinos-de-pueblo.pdf
+  url: https://riojawine.com/wp-content/uploads/2024/08/oficio-3-2024-vinos-de-pueblo-1.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2024/08
+  anio: 2024
+  campana: 2024
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2024_oc_1
+  path: data/raw/normativa/oficios_circulares/2024_OC-1.pdf
+  url: https://riojawine.com/wp-content/uploads/2024/03/oficio-circular-1-2024.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2024/03
+  anio: 2024
+  campana: 2024
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2023_oc_4_contraetiquetas_precintas
+  path: data/raw/normativa/oficios_circulares/2023_OC-4_contraetiquetas-precintas.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/07/4-2023-tolerancia-ce-p.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/07
+  anio: 2023
+  campana: 2023
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2023_oc_3_vinedos_jovenes
+  path: data/raw/normativa/oficios_circulares/2023_OC-3_vinedos-jovenes.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/07/3-2023-vinedos-jovenes.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/07
+  anio: 2023
+  campana: 2023
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2021_oc_3_stock_cualitativo
+  path: data/raw/normativa/oficios_circulares/2021_OC-3_stock-cualitativo.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/oficio-circular-3-2021-stock-cualitativo.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio: 2021
+  campana: 2021
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2020_oc_2_stock_cualitativo
+  path: data/raw/normativa/oficios_circulares/2020_OC-2_stock-cualitativo.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/oficio-2-2020-stock-cualitativo-1.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio: 2020
+  campana: 2020
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2018_oc_7_inicio_computo_envejecimiento
+  path: data/raw/normativa/oficios_circulares/2018_OC-7_inicio-computo-envejecimiento.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/actualizacion-oficio-circular-7-2018.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio: 2018
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2017_oc_8_vinos_de_municipio
+  path: data/raw/normativa/oficios_circulares/2017_OC-8_vinos-de-municipio.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/oficio-circular-2017-08-acuerdos-en-materia-de-vinos-con-indicacion-de-municipio.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio: 2017
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2017_oc_7_vinos_de_zona
+  path: data/raw/normativa/oficios_circulares/2017_OC-7_vinos-de-zona.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/oficio-circular-2017-07-acuerdos-en-materia-de-vinos-con-indicacion-de-zona.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio: 2017
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2005_oc_5_calificacion_cosecha
+  path: data/raw/normativa/oficios_circulares/2005_OC-5_calificacion-cosecha.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/11/oficio-5-2005.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/11
+  anio: 2005
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2004_oc_14_poda_vinedos
+  path: data/raw/normativa/oficios_circulares/2004_OC-14_poda-vinedos.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/oficio-circular-2004-14-normas-sobre-poda-de-vinedos.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio: 2004
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2001_oc_2_comercializacion_etiquetado
+  path: data/raw/normativa/oficios_circulares/2001_OC-2_comercializacion-etiquetado.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/oficio-circular-2001-02-indicaciones-en-la-comercializacion-propaganda-y-etiquetado-de-ciertos-vinos.pdf
+  capa: normativa
+  tipo: oficio_circular
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio: 2001
+  vigente: null
+  por_verificar: 'vigencia: los oficios de campaña aplican solo a su campaña; los antiguos (2001-2018) pueden seguir en vigor'
+- id: 2025_06_requisitos_minimos_etiquetado
+  path: data/raw/normativa/etiquetado/2025-06_requisitos-minimos-etiquetado.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/07/requisitos-minimo-de-etiquetado-17062025.pdf
+  capa: normativa
+  tipo: etiquetado
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/07
+  anio: 2025
+  vigente: true
+- id: 2026_guia_informativa_etiquetado
+  path: data/raw/normativa/etiquetado/2026_guia-informativa-etiquetado.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/03/guia-web-etiqtdo-2026.pdf
+  capa: normativa
+  tipo: etiquetado
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/03
+  anio: 2026
+  vigente: true
+- id: ley_6_2015_dop_igp_consolidada
+  path: data/raw/normativa/marco_legal/Ley-6-2015_DOP-IGP_consolidada.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/11/boe-a-2015-5288-consolidado.pdf
+  capa: normativa
+  tipo: marco_legal
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/11
+  vigente: true
+- id: rd_267_2017_desarrollo_ley_6_2015
+  path: data/raw/normativa/marco_legal/RD-267-2017_desarrollo-Ley-6-2015.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/boe-a-2017-2991.pdf
+  capa: normativa
+  tipo: marco_legal
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  vigente: true
+- id: estatutos_consejo_regulador_vigentes_2023
+  path: data/raw/normativa/marco_legal/estatutos-consejo-regulador_vigentes-2023.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/09/estatutos-vigentes-a-06062023.pdf
+  capa: normativa
+  tipo: marco_legal
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/09
+  vigente: true
+- id: estatutos_consejo_regulador_orden_apm_544_2017
+  path: data/raw/normativa/marco_legal/estatutos-consejo-regulador_Orden-APM-544-2017.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/estatutos-consejo-regulador.pdf
+  capa: normativa
+  tipo: marco_legal
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  vigente: false
+  nota: 'Texto histórico: sustituido por los estatutos vigentes consolidados'
+- id: orden_apa_1108_2020_modif_estatutos
+  path: data/raw/normativa/marco_legal/Orden-APA-1108-2020_modif-estatutos.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/11/boe-a-2020-15042.pdf
+  capa: normativa
+  tipo: marco_legal
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/11
+  vigente: false
+  nota: 'Texto histórico: sustituido por los estatutos vigentes consolidados'
+- id: orden_apa_566_2023_modif_estatutos
+  path: data/raw/normativa/marco_legal/Orden-APA-566-2023_modif-estatutos.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/11/boe-a-2023-13521.pdf
+  capa: normativa
+  tipo: marco_legal
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/11
+  vigente: false
+  nota: 'Texto histórico: sustituido por los estatutos vigentes consolidados'
+- id: listado_vinedos_singulares_2019_2025
+  path: data/raw/datos/vinedos_singulares/listado-vinedos-singulares_2019-2025.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/07/vs-2019-2020-2021-2022-2023-2024-2025.pdf
+  capa: datos
+  tipo: vinedos_singulares
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/07
+  anio: 2019
+  vigente: true
+- id: 2025_orden_apa_571_2025
+  path: data/raw/datos/vinedos_singulares/2025_Orden-APA-571-2025.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/11/boe-2025-vinedo-singular.pdf
+  capa: datos
+  tipo: vinedos_singulares
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/11
+  anio: 2025
+  vigente: true
+- id: 2024_orden_vinedos_singulares
+  path: data/raw/datos/vinedos_singulares/2024_orden-vinedos-singulares.pdf
+  url: https://riojawine.com/wp-content/uploads/2024/08/boe-2024-vinedo-singular.pdf
+  capa: datos
+  tipo: vinedos_singulares
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2024/08
+  anio: 2024
+  vigente: true
+- id: 2023_orden_apa_873_2023
+  path: data/raw/datos/vinedos_singulares/2023_Orden-APA-873-2023.pdf
+  url: https://riojawine.com/wp-content/uploads/2024/08/boe-2023-vinedo-singular.pdf
+  capa: datos
+  tipo: vinedos_singulares
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2024/08
+  anio: 2023
+  vigente: true
+- id: 2022_orden_apa_794_2022
+  path: data/raw/datos/vinedos_singulares/2022_Orden-APA-794-2022.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/boe-a-2022-13770.pdf
+  capa: datos
+  tipo: vinedos_singulares
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio: 2022
+  vigente: true
+- id: 2021_orden_apa_468_2021
+  path: data/raw/datos/vinedos_singulares/2021_Orden-APA-468-2021.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/boe-a-2021-8011.pdf
+  capa: datos
+  tipo: vinedos_singulares
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio: 2021
+  vigente: true
+- id: 2020_orden_apa_780_2020
+  path: data/raw/datos/vinedos_singulares/2020_Orden-APA-780-2020.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/05/boe-a-2020-9446.pdf
+  capa: datos
+  tipo: vinedos_singulares
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/05
+  anio: 2020
+  vigente: true
+- id: 2019_orden_apa_816_2019
+  path: data/raw/datos/vinedos_singulares/2019_Orden-APA-816-2019.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/05/boe-a-2019-11186.pdf
+  capa: datos
+  tipo: vinedos_singulares
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/05
+  anio: 2019
+  vigente: true
+- id: estadisticas_2025
+  path: data/raw/datos/estadisticas/estadisticas_2025.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/10/doca-rioja-memoria-anual-2025-estadisticas-caste-ok.pdf
+  capa: datos
+  tipo: estadisticas
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/10
+  anio_datos: 2025
+  vigente: null
+- id: estadisticas_2024
+  path: data/raw/datos/estadisticas/estadisticas_2024.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/06/doca-rioja-memoria-anual-2024-estadisticas.pdf
+  capa: datos
+  tipo: estadisticas
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/06
+  anio_datos: 2024
+  vigente: null
+- id: estadisticas_2022
+  path: data/raw/datos/estadisticas/estadisticas_2022.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/05/doca-rioja-memoria-anual-2022-estadisticas.pdf
+  capa: datos
+  tipo: estadisticas
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/05
+  anio_datos: 2022
+  vigente: null
+- id: estadisticas_2021
+  path: data/raw/datos/estadisticas/estadisticas_2021.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/doca-rioja-estadisticas2021.pdf
+  capa: datos
+  tipo: estadisticas
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio_datos: 2021
+  vigente: null
+- id: estadisticas_2020
+  path: data/raw/datos/estadisticas/estadisticas_2020.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/estadisticas-rioja2020.pdf
+  capa: datos
+  tipo: estadisticas
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio_datos: 2020
+  vigente: null
+- id: estadisticas_2019
+  path: data/raw/datos/estadisticas/estadisticas_2019.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/estadisticas-rioja2019.pdf
+  capa: datos
+  tipo: estadisticas
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio_datos: 2019
+  vigente: null
+- id: estadisticas_2018
+  path: data/raw/datos/estadisticas/estadisticas_2018.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/estadisticas-rioja-2018.pdf
+  capa: datos
+  tipo: estadisticas
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio_datos: 2018
+  vigente: null
+- id: memoria_2025
+  path: data/raw/datos/memorias/memoria_2025.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/10/doca-rioja-memoria-anual-2025-final.pdf
+  capa: datos
+  tipo: memoria
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/10
+  anio_datos: 2025
+  vigente: null
+- id: memoria_2025_resumen_ejecutivo
+  path: data/raw/datos/memorias/memoria_2025_resumen-ejecutivo.pdf
+  url: https://riojawine.com/wp-content/uploads/2026/06/doca-rioja-memoria2025-resumen-ejecutivo.pdf
+  capa: datos
+  tipo: memoria
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2026/06
+  anio_datos: 2025
+  vigente: null
+- id: memoria_2024
+  path: data/raw/datos/memorias/memoria_2024.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/05/doca-rioja-memoria-nual-2024-def.pdf
+  capa: datos
+  tipo: memoria
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/05
+  anio_datos: 2024
+  vigente: null
+- id: memoria_2024_resumen_ejecutivo
+  path: data/raw/datos/memorias/memoria_2024_resumen-ejecutivo.pdf
+  url: https://riojawine.com/wp-content/uploads/2025/05/doca-rioja-memoria2024-resumen-ejecutivo-online-1.pdf
+  capa: datos
+  tipo: memoria
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2025/05
+  anio_datos: 2024
+  vigente: null
+- id: memoria_2023_incluye_estadisticas
+  path: data/raw/datos/memorias/memoria_2023_incluye-estadisticas.pdf
+  url: https://riojawine.com/wp-content/uploads/2024/06/doca-rioja-memoria-anual-2023-v6ok.pdf
+  capa: datos
+  tipo: memoria
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2024/06
+  anio_datos: 2023
+  vigente: null
+- id: memoria_2023_resumen_ejecutivo
+  path: data/raw/datos/memorias/memoria_2023_resumen-ejecutivo.pdf
+  url: https://riojawine.com/wp-content/uploads/2024/06/doca-rioja-memoria2023-resumen-ejecutivo-v6.pdf
+  capa: datos
+  tipo: memoria
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2024/06
+  anio_datos: 2023
+  vigente: null
+- id: memoria_2022
+  path: data/raw/datos/memorias/memoria_2022.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/05/memoriaconsejorioja2022.pdf
+  capa: datos
+  tipo: memoria
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/05
+  anio_datos: 2022
+  vigente: null
+- id: memoria_2021
+  path: data/raw/datos/memorias/memoria_2021.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/doca-rioja-memoria-anual-2021.pdf
+  capa: datos
+  tipo: memoria
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio_datos: 2021
+  vigente: null
+- id: memoria_2020
+  path: data/raw/datos/memorias/memoria_2020.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/memoriaconsejorioja2020.pdf
+  capa: datos
+  tipo: memoria
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio_datos: 2020
+  vigente: null
+- id: memoria_2019
+  path: data/raw/datos/memorias/memoria_2019.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/memoria-consejo-2019-esp-1.pdf
+  capa: datos
+  tipo: memoria
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio_datos: 2019
+  vigente: null
+- id: memoria_2018
+  path: data/raw/datos/memorias/memoria_2018.pdf
+  url: https://riojawine.com/wp-content/uploads/2023/04/memoria-2018-web.pdf
+  capa: datos
+  tipo: memoria
+  fuente: Consejo Regulador DOCa Rioja (riojawine.com)
+  fecha_publicacion_web: 2023/04
+  anio_datos: 2018
+  vigente: null
+capa_divulgativa:
+  id_prefijo: anada_
+  path: data/raw/divulgativa/anadas/
+  url: https://riojawine.com/es/doca-rioja/anadas/
+  nota: 101 añadas (1925-2025) obtenidas con src/rag_rioja/ingest/scrape_web.py

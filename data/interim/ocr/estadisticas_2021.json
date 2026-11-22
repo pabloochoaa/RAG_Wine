@@ -1,0 +1,8 @@
+{
+ "id": "estadisticas_2021",
+ "path": "data/raw/datos/estadisticas/estadisticas_2021.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": "ESTADÍSTICAS 2021\n\n"
+ }
+}

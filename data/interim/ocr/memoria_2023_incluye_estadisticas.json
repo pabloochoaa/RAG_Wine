@@ -1,0 +1,14 @@
+{
+ "id": "memoria_2023_incluye_estadisticas",
+ "path": "data/raw/datos/memorias/memoria_2023_incluye-estadisticas.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": "MEMORIA\nANUAL\n\nCONSEJO REGULADOR DE\nLA DENOMINACIÓN DE\n\nORIGEN CALIFICADA RIOJA\n\n",
+  "10": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2023\n\n",
+  "26": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2023\n\n",
+  "49": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2023\n\nRioja Wine Academy\n\n",
+  "56": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2023\n\nRIOJa\n\n",
+  "62": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2023\n\nCalidad y Sostenibilidad\n\nCompromiso -\n\ncon la.calidad y\nla sostenibilidad -\n\n",
+  "74": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2023\n\nYA) a\n\nResultados:\n\n"
+ }
+}

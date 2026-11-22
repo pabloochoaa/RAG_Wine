@@ -1,0 +1,8 @@
+{
+ "id": "estadisticas_2020",
+ "path": "data/raw/datos/estadisticas/estadisticas_2020.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": "EN CIFRAS\n\nESTADÍSTICAS 2020\n"
+ }
+}

@@ -1,0 +1,20 @@
+# Secretos
+.env
+
+# Datos y artefactos regenerables (los PDF se descargan con pipelines/01_download.py)
+data/raw/
+data/processed/
+index/
+evaluation/results/
+
+# data/interim/ocr SÍ se versiona: el OCR es costoso de regenerar
+data/interim/*
+!data/interim/ocr/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/

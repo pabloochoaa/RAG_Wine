@@ -1,0 +1,9 @@
+{
+ "id": "memoria_2019",
+ "path": "data/raw/datos/memorias/memoria_2019.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": "MEMORIA ANUAL 2019\n\nCONSEJO REGULADOR\nDE LA DENOMINACIÓN DE ORIGEN CALIFICADA RIOJA\n\n",
+  "44": "COMUNICACIÓN Y PROMOCIÓN\nACTIVIDADES EN ESPAÑA\n\n|\n"
+ }
+}

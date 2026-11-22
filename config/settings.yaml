@@ -1,0 +1,42 @@
+# Configuración del sistema RAG DOCa Rioja.
+# Todas las rutas son relativas a la raíz del proyecto.
+
+paths:
+  sources: config/sources.yaml
+  raw: data/raw
+  interim: data/interim          # texto extraído por documento (+ OCR) y tablas en CSV
+  ocr_cache: data/interim/ocr    # texto OCR precalculado de los PDF escaneados
+  processed: data/processed      # chunks.jsonl, fichas.jsonl
+  index: index                   # embeddings y BM25
+  results: evaluation/results
+
+extraction:
+  min_chars_per_page: 200        # por debajo se considera página escaneada y se usa OCR
+  ocr_lang: spa
+  ocr_dpi: 300
+  run_ocr_if_missing: false      # true = ejecuta Tesseract si falta el OCR en caché (requiere instalarlo)
+
+chunking:
+  max_chars: 1200                # tamaño objetivo de cada fragmento
+  overlap_chars: 200             # solapamiento entre fragmentos consecutivos
+  min_chars: 150                 # fragmentos más cortos se fusionan con el siguiente
+
+embedding:
+  provider: bge-m3               # bge-m3 (local, sentence-transformers) | gemini
+  model_id: BAAI/bge-m3
+  gemini_model: gemini-embedding-001
+  batch_size: 16
+  device: auto                   # auto | cpu | cuda
+
+retrieval:
+  strategy: hybrid               # lexical | semantic | hybrid
+  top_k: 8                       # fragmentos que se pasan al modelo generativo
+  candidates: 50                 # candidatos por recuperador antes de fusionar
+  rrf_k: 60                      # constante de Reciprocal Rank Fusion
+  prefer_current: true           # sin año en la pregunta, prioriza normativa vigente
+  outdated_penalty: 0.5          # factor aplicado a normativa no vigente cuando prefer_current
+
+generation:
+  model: gemini-2.5-flash
+  temperature: 0.0
+  max_output_tokens: 1024

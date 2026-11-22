@@ -1,0 +1,8 @@
+{
+ "id": "estadisticas_2025",
+ "path": "data/raw/datos/estadisticas/estadisticas_2025.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2025\n\nResultados y 3\n\nLEDGER\n\nL\n\n>”\n\n,\n\nÑ\n\nÑ\n"
+ }
+}

@@ -1,0 +1,30 @@
+# Núcleo
+pyyaml>=6.0
+python-dotenv>=1.0
+numpy>=1.26
+pandas>=2.1
+
+# Ingesta y extracción
+requests>=2.31
+beautifulsoup4>=4.12
+pypdf>=4.0
+pdfplumber>=0.11
+
+# OCR (solo si añades PDF escaneados nuevos; el OCR del corpus actual ya está en data/interim/ocr)
+# Requiere además instalar Tesseract con el idioma español: https://github.com/UB-Mannheim/tesseract/wiki
+pytesseract>=0.3.10
+pypdfium2>=4.0
+
+# Embeddings locales (BGE-M3)
+sentence-transformers>=3.0
+torch>=2.2
+
+# Generación y embeddings con Gemini
+google-genai>=1.0
+
+# Notebooks (notebooks/explorar_rag.ipynb en VS Code o Jupyter)
+ipykernel>=6.0
+
+# Evaluación y tests
+pytest>=8.0
+# ragas>=0.2   # opcional: métricas RAGAs (fidelidad, relevancia)

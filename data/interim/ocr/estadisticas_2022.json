@@ -1,0 +1,8 @@
+{
+ "id": "estadisticas_2022",
+ "path": "data/raw/datos/estadisticas/estadisticas_2022.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": ""
+ }
+}

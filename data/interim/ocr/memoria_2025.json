@@ -1,0 +1,14 @@
+{
+ "id": "memoria_2025",
+ "path": "data/raw/datos/memorias/memoria_2025.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2025\n\nMEMORIA ANUAL\nCONSEJO REGULADOR DE LA\nDENOMINACIÓN DE ORIGEN\nCALIFICADA RIOJA\n\n2025\n\n",
+  "15": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2025\n\n",
+  "32": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2025\n\n",
+  "55": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2025\n\n| Rioja Wine Academy |\n\n$ E\n\nA\na\n\n| ar\n\nal\n\ne A, ., “Y\nA : ,\n+ e E\n\nh\n\na :\n\nal\n\n",
+  "62": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2025\n\n",
+  "67": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2025\n\nCalidad y Sostenibilidad\n\n67\n",
+  "79": "MEMORIA ANUAL | Consejo Regulador de la Denominación de Origen Calificada Rioja | 2025\n\nResultados y\nJ estadísticas\n\nRIOJa\n\nRIOJa\n"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "id": "estadisticas_2018",
+ "path": "data/raw/datos/estadisticas/estadisticas_2018.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": "Estadísticas\n2018\n\nEl Rioja\nen cifras\n\n",
+  "14": "Consejo Regulador de la Denominación de Origen Calificada Rio\nEstambrera, 52. Logroño. 26006. La Rioja . España\n\nT. +34 941 500 400 F. +34 941 500 664 Email: infotriojawine.com\nwww.riojawine.com\n\nY : E . -\n(£) O Rioja Wine España\n\nHRiojaWine +SaberQuiénEres\n"
+ }
+}

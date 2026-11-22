@@ -1,0 +1,9 @@
+{
+ "id": "memoria_2018",
+ "path": "data/raw/datos/memorias/memoria_2018.pdf",
+ "motor": "tesseract-spa-300dpi",
+ "paginas": {
+  "1": "CONSEJO REGULADOR DE LA D\nDE ORIGEN CALIFICADA RIOJA\n\nDenominación de Origen Calificada Rioja\n\n",
+  "29": "Actividades por departamentos\n\nServicios Administrativos\nAsesoría Jurídica\nComunicación y Promoción\n\nÓrgano de Control\n\n"
+ }
+}
