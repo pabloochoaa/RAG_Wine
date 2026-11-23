@@ -27,8 +27,16 @@ def run(configs: list[str], retrieval_only: bool = False, pause_s: float = 1.0) 
     questions = load_questions()
     stamp = datetime.now().strftime("%Y%m%d_%H%M")
     summary = {}
+    # Las configuraciones semántica e híbrida necesitan embeddings: si el índice se construyó
+    # con --solo-bm25 se omiten con un aviso en lugar de abortar toda la evaluación
+    manifest = json.loads((get_path("index") / "manifest.json").read_text(encoding="utf-8"))
+    has_embeddings = bool(manifest.get("provider"))
     for cfg in configs:
         if retrieval_only and cfg == "baseline":
+            continue
+        if cfg in ("semantic", "hybrid") and not has_embeddings:
+            print(f"[{cfg}] omitida: no hay embeddings en index/ "
+                  f"(ejecuta pipelines/04_build_index.py sin --solo-bm25)")
             continue
         out_dir = get_path("results") / f"{stamp}_{cfg}{'_recuperacion' if retrieval_only else ''}"
         out_dir.mkdir(parents=True, exist_ok=True)
